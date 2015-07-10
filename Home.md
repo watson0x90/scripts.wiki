@@ -1,4 +1,4 @@
-## # Decode Gzip Base64 Strings
+### Decode Gzip Base64 Strings
 The following code will decode a GZIP Base64 String:
 
     import base64
